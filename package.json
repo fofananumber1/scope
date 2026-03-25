@@ -1,0 +1,20 @@
+{
+  "name": "shscope",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace backend & npm run dev --workspace frontend",
+    "frontend": "npm run dev --workspace frontend",
+    "backend": "npm run dev --workspace backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
